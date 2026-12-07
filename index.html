@@ -1,70 +1,57 @@
 <!doctype html>
-<html lang="ko">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f6f7fb" />
-    <meta
-      name="description"
-      content="김명현 백엔드 개발자 포트폴리오. 제때약·여행픽·5ASIS에서 맡은 일과 기술을 사용한 이유, AI를 활용하고 결과를 확인한 과정을 소개합니다."
-    />
-    <title>김명현 | Backend Developer</title>
-    <link rel="icon" href="./assets/mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./style.css?v=20261118-decisions" />
-    <script src="./app.js?v=20261118-decisions" defer></script>
-  </head>
-  <body>
-    <a class="skip" href="#main">본문으로 이동</a>
-    <header class="header">
-      <a class="brand" href="#" aria-label="김명현 포트폴리오 처음으로"
-        >MH<span> / KIM MYEONGHYEON</span></a
-      >
-      <button
-        id="menu-toggle"
-        class="menu-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="primary-nav"
-      >
-        메뉴
-      </button>
-      <nav id="primary-nav" aria-label="주 메뉴">
-        <a href="#projects">프로젝트</a>
-        <a href="#ai-practice">AI 활용</a>
-        <a href="#about">소개</a>
-        <a href="#skills">기술</a>
-        <a href="#contact">연락처</a>
-      </nav>
-    </header>
-    <main id="main" tabindex="-1">
-      <p class="loading" role="status">포트폴리오를 불러오는 중입니다.</p>
-    </main>
-    <dialog
-      id="detail-dialog"
-      class="detail-dialog"
-      aria-labelledby="detail-title"
-    >
-      <header class="dialog-header">
-        <h2 id="detail-title">상세 내용</h2>
-        <button
-          id="close-detail"
-          class="close-detail"
-          type="button"
-          aria-label="상세창 닫기"
-          autofocus
-        >
-          닫기 ×
-        </button>
-      </header>
-      <div id="detail-body" class="detail-body" tabindex="0"></div>
-    </dialog>
-    <footer><span>김명현 · Backend Portfolio</span><span>2026</span></footer>
-    <noscript
-      ><p class="loading">
-        JavaScript를 켜거나
-        <a href="./assets/kim-myeonghyeon-portfolio.pdf">PDF 포트폴리오</a>를
-        확인할 수 있습니다.
-      </p></noscript
-    >
-  </body>
-</html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김명현 | 백엔드 개발자 포트폴리오</title><meta name="description" content="김명현의 Java·Spring 개발 포트폴리오. 여행픽, 제때약, 5ASIS에서 맡은 기능과 확인한 결과를 소개합니다.">
+<meta name="theme-color" content="#f7f5ef"><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=20261207"></head>
+<body><a href="#main" class="skip">본문으로 이동</a>
+<header class="frame top" id="top"><a class="brand" href="#top">김명현</a><nav aria-label="주 메뉴"><a href="#projects">프로젝트</a><a href="#about">소개</a><a href="#contact">연락처</a></nav><a class="pdf" href="assets/kim-myeonghyeon-portfolio.pdf">포트폴리오 PDF <span aria-hidden="true">↗</span></a></header>
+<main class="frame" id="main"><section class="intro" aria-labelledby="name">
+<div><p class="eyebrow">Java / Spring / MyBatis / Oracle</p>
+<h1 id="name">김명현<span>백엔드 개발자</span></h1><p class="intro-copy">Java와 Spring으로 외부 API와 데이터베이스를 연결했습니다. 여행픽에서는 공동 일정과 Oracle 이전, 제때약에서는 의약품 조회와 복용 상태 관리, 5ASIS에서는 Steam 연동을 맡았습니다.</p><div class="links"><a href="mailto:sudalsudal1127@naver.com">이메일</a><a href="https://github.com/SudalSudal01">GitHub</a></div></div>
+<img class="portrait" src="assets/profile.png" alt="김명현 프로필 사진" width="1099" height="1431"></section>
+<section id="projects" aria-labelledby="project-heading"><div class="section-head"><h2 id="project-heading">프로젝트</h2><nav aria-label="프로젝트 바로가기"><a href="#travel-pick">여행픽</a><a href="#jette-yak">제때약</a><a href="#5asis">5ASIS</a></nav></div><article class="project" id="travel-pick" aria-labelledby="travel-pick-title">
+ <p class="project-no">01<span>개인 프로젝트</span></p>
+ <div class="project-body">
+  <div class="project-main">
+   <div><p class="eyebrow">2026.10 · 개발 중</p>
+   <h3 id="travel-pick-title">여행픽</h3><p class="lead">여행 코스 세 가지를 비교하고, 동행과 일정을 함께 고치는 웹 서비스입니다.</p>
+   <p><b>맡은 일</b> 기획 · AI 추천 · 공동 일정 · DB 이전 · 검증</p>
+   <ul class="stack" aria-label="사용 기술"><li>Java 21</li><li>Spring Boot 4</li><li>Spring Security</li><li>MyBatis</li><li>Oracle 19c</li><li>Flyway</li><li>React 19</li><li>TypeScript</li><li>Gemini API</li></ul>
+   <div class="links"><a href="https://github.com/SudalSudal01/yeohaeng-pick/blob/646d1cf/docs/verification.md">테스트 기록</a><a href="https://github.com/SudalSudal01/yeohaeng-pick/blob/646d1cf/docs/oracle-setup.md">Oracle 이전 기록</a><a href="https://github.com/SudalSudal01/yeohaeng-pick">프로젝트 코드</a></div></div>
+   <figure class="shot"><a href="./assets/travel-explore.png" aria-label="지역·취향으로 장소 탐색 원본 화면"><img src="./assets/travel-explore.png" alt="여행픽 지역·취향으로 장소 탐색 화면" loading="eager"></a><figcaption>지역·취향으로 장소 탐색 · 시연 화면</figcaption></figure>
+  </div>
+  <details><summary>여행픽에서 구현한 내용</summary><div class="details-content"><section><h4>비교에서는 계산만, 저장할 때는 다시 확인</h4><p>화면을 열어 둔 사이 동행이 일정을 바꿀 수 있습니다. 장소 변경을 비교할 때는 DB에 쓰지 않고, 적용할 때 현재 참여 권한과 일정 버전, 예약 충돌을 확인했습니다. 변경 내역과 일정은 같은 트랜잭션에 저장했습니다.</p></section><section><h4>장소 추천과 일정 계산을 나눴습니다</h4><p>Gemini는 실제로 조회한 장소의 순위만 매깁니다. 후보에 없는 ID는 제외하고, 방문 순서와 이동 시간은 서버에서 계산했습니다. Gemini 응답을 쓸 수 없으면 규칙 기반 추천으로 전환합니다.</p></section><section><h4>기존 데이터가 그대로 남는지 확인</h4><p>빈 문자열과 날짜, 긴 본문을 두 DB에서 다르게 처리해 MyBatis 매핑을 점검했습니다. Flyway로 스키마를 관리하고, 이전 전후 행 수와 데이터 해시를 비교했습니다. 2026년 11월 13일 기록 기준, H2와 격리된 Oracle QA 구성에서 백엔드 테스트가 각각 246개 통과했습니다.</p></section><p class="note">개발 중인 개인 프로젝트입니다. 조회하지 않은 이동 시간과 가격은 추정값으로 표시하며, 외부 예약 재고는 확인하지 않습니다.</p>
+    <div class="screens"><figure><a href="./assets/travel-courses.jpg"><img src="./assets/travel-courses.jpg" alt="여행픽 여행 코스 3안 비교 화면" loading="lazy"></a><figcaption>같은 여행 조건으로 만든 세 코스를 비교합니다. 조회하지 않은 가격은 추정값으로 표시했습니다.</figcaption></figure><figure><a href="./assets/travel-regions.png"><img src="./assets/travel-regions.png" alt="여행픽 여행 조건 선택 화면" loading="lazy"></a><figcaption>버튼으로 여러 지역과 여행 조건을 고릅니다. 저장한 기본 취향도 이번 여행에 맞게 바꿀 수 있습니다.</figcaption></figure></div>
+  </div></details>
+ </div></article><article class="project" id="jette-yak" aria-labelledby="jette-yak-title">
+ <p class="project-no">02<span>팀 프로젝트 · 5명</span></p>
+ <div class="project-body">
+  <div class="project-main">
+   <div><p class="eyebrow">2026.09.15 ~ 2026.10.14</p>
+   <h3 id="jette-yak-title">제때약</h3><p class="lead">약을 등록하고 복용 상태를 남기며, 의약품 주의정보를 찾아보는 팀 프로젝트입니다.</p>
+   <p><b>맡은 일</b> 상담 챗봇 · 커뮤니티 · 내 약 관리 · 결과 발표</p>
+   <ul class="stack" aria-label="사용 기술"><li>Java 21</li><li>Spring MVC</li><li>MyBatis</li><li>Oracle</li><li>React</li><li>Gemini API</li></ul>
+   <div class="links"><a href="https://github.com/SudalSudal01/Jette-Yak">프로젝트 코드</a><a href="https://github.com/jws909/Jette-Yak">팀 원본</a></div></div>
+   <figure class="shot"><a href="./assets/jette-chat.jpg" aria-label="AI 상담 원본 화면"><img src="./assets/jette-chat.jpg" alt="제때약 AI 상담 화면" loading="lazy"></a><figcaption>AI 상담 · 시연 화면</figcaption></figure>
+  </div>
+  <details><summary>제때약에서 구현한 내용</summary><div class="details-content"><section><h4>질문에 없는 약은 검색 조건에서 제외</h4><p>Gemini가 질문을 분류하면, 서버가 실제 질문에 나온 약 이름과 허용된 검색 조건을 확인합니다. MyBatis로 Oracle의 의약품과 DUR 주의정보를 조회하고, DB에서 확인한 정보와 AI가 덧붙인 설명을 구분했습니다.</p></section><section><h4>복용 중인 약만 비교</h4><p>로그인 세션의 사용자 ID로 등록 내역을 조회합니다. 복용 기간과 상태를 함께 확인해 보관하거나 복용이 끝난 약은 비교에서 뺐고, 같은 제품은 한 번만 비교했습니다.</p></section><section><h4>글을 숨겨도 신고 기록은 남겼습니다</h4><p>게시글을 바꿀 때 서버에서 작성자·관리자 권한을 확인했습니다. 삭제된 글은 목록에서 숨기되, 댓글과 신고는 원래 글에 연결해 두었습니다.</p></section><p class="note">팀 5명 중 상담, 내 약 관리, 커뮤니티와 발표를 맡았습니다. 화면의 계정과 복용 정보는 시연용입니다.</p>
+    <div class="screens"><figure><a href="./assets/jette-medications.jpg"><img src="./assets/jette-medications.jpg" alt="제때약 내 약 관리 화면" loading="lazy"></a><figcaption>약을 등록한 경로와 현재 복용·보관 상태를 나누어 표시했습니다. 상태를 바꿀 때 서버에서 등록한 사용자를 확인했습니다.</figcaption></figure><figure><a href="./assets/jette-community.jpg"><img src="./assets/jette-community.jpg" alt="제때약 커뮤니티 화면" loading="lazy"></a><figcaption>게시글을 조회하고 검색하거나 작성할 수 있습니다. 글을 변경할 때는 작성자·관리자 권한을 확인했습니다.</figcaption></figure></div>
+  </div></details>
+ </div></article><article class="project" id="5asis" aria-labelledby="5asis-title">
+ <p class="project-no">03<span>팀 프로젝트 · 4명</span></p>
+ <div class="project-body">
+  <div class="project-main">
+   <div><p class="eyebrow">2026.08.20 ~ 2026.09.08</p>
+   <h3 id="5asis-title">5ASIS</h3><p class="lead">인기·할인 게임과 게임별 게시글을 함께 보는 커뮤니티입니다.</p>
+   <p><b>맡은 일</b> 메인 대시보드 · Steam API 연동 · 결과 발표</p>
+   <ul class="stack" aria-label="사용 기술"><li>Java 11</li><li>Spring MVC</li><li>JSP</li><li>MyBatis</li><li>Oracle</li><li>RestTemplate</li><li>Steam Store API</li></ul>
+   <div class="links"><a href="https://github.com/SudalSudal01/Team_5asis">프로젝트 코드</a><a href="https://github.com/PSK6262/Team_5asis">팀 원본</a></div></div>
+   <figure class="shot"><a href="./assets/oasis-dashboard.jpg" aria-label="메인 대시보드 원본 화면"><img src="./assets/oasis-dashboard.jpg" alt="5ASIS 메인 대시보드 화면" loading="lazy"></a><figcaption>메인 대시보드 · 시연 화면</figcaption></figure>
+  </div>
+  <details><summary>5ASIS에서 구현한 내용</summary><div class="details-content"><section><h4>Steam 응답 세 가지를 같은 게임 카드로</h4><p>할인·검색·상세 API마다 이름과 이미지의 위치가 달랐습니다. RestTemplate로 받은 응답을 같은 DTO로 변환해, DB의 인기 게임과 Steam의 할인·랜덤 게임을 JSP 대시보드에 표시했습니다.</p></section><section><h4>목록이 비어도 외부 호출을 반복하지 않게</h4><p>게임 ID로 중복을 거르고 한 목록에 최대 6개를 표시했습니다. 빈 결과와 중복이 계속되면 외부 요청을 최대 10회에서 멈췄습니다.</p></section><section><h4>팀원과 같은 입력으로 검색 오류 재현</h4><p>상단 검색 필터가 작동하지 않을 때 담당 팀원과 화면에서 사용한 입력과 기대 결과를 맞췄습니다. 수정 후에는 같은 조건으로 다시 검색해 결과를 전달했습니다.</p></section><p class="note">팀 4명 중 메인 화면·Steam API 연동·발표를 맡았습니다. Steam 호출 실패와 검색 결과 없음은 당시 화면에서 따로 구분하지 못했습니다.</p>
+    <div class="screens"><figure><a href="./assets/oasis-steam.jpg"><img src="./assets/oasis-steam.jpg" alt="5ASIS Steam 게임 카드 화면" loading="lazy"></a><figcaption>Steam 응답을 변환해 이름·이미지·할인 정보를 카드에 표시했습니다. 첨부 화면에는 시연용 데이터를 썼습니다.</figcaption></figure></div>
+  </div></details>
+ </div></article></section>
+<section class="about" id="about" aria-labelledby="about-title"><div><h2 id="about-title">소개</h2><p>대학 서버 수업에서 공공기관 API의 응답을 받아 화면에 필요한 값으로 바꿔 봤습니다. 청주의 SI 기업에서 한 달간 실습한 뒤, 휴먼교육센터에서 Java·Spring을 배우며 팀 프로젝트 두 건에서 기능 구현과 결과 발표를 맡았습니다.</p></div><div><h3>학력 · 교육 · 자격</h3><dl><div><dt>서원대학교</dt><dd>AI소프트웨어학과 · 2020.03 ~ 2026.02</dd></div><div><dt>휴먼교육센터</dt><dd>Java·Spring 풀스택 개발 과정 · 2026.04.20 ~ 2026.10.15</dd></div><div><dt>리눅스마스터 2급</dt><dd>취득 · 2023.12</dd></div></dl></div></section>
+</main><footer class="frame bottom" id="contact"><div><strong>김명현</strong><p>백엔드 개발자</p></div><div class="links"><a href="mailto:sudalsudal1127@naver.com">이메일</a><a href="https://github.com/SudalSudal01">GitHub</a><a href="assets/kim-myeonghyeon-portfolio.pdf">PDF</a><a href="#top">맨 위로 ↑</a></div></footer>
+</body></html>
+

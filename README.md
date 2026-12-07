@@ -1,13 +1,9 @@
 # 김명현 | 백엔드 개발자 포트폴리오
 
-공개 웹: https://SudalSudal01.github.io/backend-portfolio/
+- [웹 포트폴리오](https://sudalsudal01.github.io/backend-portfolio/)
+- [지원용 PDF](https://sudalsudal01.github.io/backend-portfolio/assets/kim-myeonghyeon-portfolio.pdf)
 
-제때약 → 여행픽 → 5ASIS 순으로 담당 기능과 설계·검증 경험을 소개합니다.
-팀 프로젝트의 개인 기여와 전체 성과를 구분하고 개인 포크와 팀 원본을 함께 연결합니다.
+여행픽, 제때약, 5ASIS의 화면과 직접 맡은 일을 소개합니다. 팀 프로젝트에는 개인 포크와 팀 원본을 따로 연결했습니다.
 
-- `index.html`, `style.css`, `app.js`, `data.json`: 정적 웹
-- `assets/kim-myeonghyeon-portfolio.pdf`: 지원용 PDF
-- `assets/profile.png`: 본인이 제공한 프로필 사진
-- `main` 루트의 파일을 GitHub Pages로 배포합니다. `.nojekyll`은 정적 파일을 그대로 제공합니다.
+GitHub Pages는 `main` 루트에서 정적 파일을 제공합니다. `index.html`에 프로젝트 본문, `style.css`에 화면 레이아웃, `assets/`에 시연 이미지와 PDF가 있습니다.
 
-서비스 API·DB·환경변수는 포함하지 않습니다. 포트폴리오는 사용자에게 공개를 허용받은 프로필과 프로젝트 설명으로 구성합니다.
