@@ -1,51 +1,65 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>김명현 | 백엔드 개발자 포트폴리오</title><meta name="description" content="김명현의 Java·Spring 개발 포트폴리오. 여행픽, 제때약, 5ASIS에서 맡은 기능과 확인한 결과를 소개합니다.">
-<meta name="theme-color" content="#f7f5ef"><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=20261209"></head>
+<meta name="theme-color" content="#f7f5ef"><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=wording-1"></head>
 <body><a href="#main" class="skip">본문으로 이동</a>
-<header class="frame top" id="top"><a class="brand" href="#top">김명현</a><nav aria-label="주 메뉴"><a href="#projects">프로젝트</a><a href="#about">소개</a><a href="#contact">연락처</a></nav><a class="pdf" href="assets/kim-myeonghyeon-portfolio.pdf?v=20261209">포트폴리오 PDF <span aria-hidden="true">↗</span></a></header>
+<header class="frame top" id="top"><a class="brand" href="#top">김명현</a><nav aria-label="주 메뉴"><a href="#projects">프로젝트</a><a href="#about">소개</a><a href="#contact">연락처</a></nav><a class="pdf" href="assets/kim-myeonghyeon-portfolio.pdf?v=wording-1">포트폴리오 PDF <span aria-hidden="true">↗</span></a></header>
 <main class="frame" id="main"><section class="intro" aria-labelledby="name">
 <div><p class="eyebrow">Java / Spring / MyBatis / Oracle</p>
-<h1 id="name">김명현<span>백엔드 개발자</span></h1><p class="intro-copy">대학 서버 수업에서 공공 API 응답을 화면에 필요한 데이터로 바꾸며 백엔드에 관심을 갖게 됐습니다. Java·Spring으로 API를 만들고, 데이터를 옮기거나 수정한 뒤에도 기존 값과 서비스 규칙이 유지되는지 확인하는 일을 좋아합니다.</p><div class="links"><a href="mailto:sudalsudal1127@naver.com">이메일</a><a href="https://github.com/SudalSudal01">GitHub</a></div></div>
+<h1 id="name">김명현<span>백엔드 개발자</span></h1><p class="intro-copy">대학 서버 수업에서 공공 API 응답을 화면에 맞게 가공하면서 백엔드에 관심을 갖게 됐습니다.<br>
+Java와 Spring으로 API를 만들고, 데이터를 옮기거나 수정한 뒤에도 필요한 값과 서비스 규칙이 그대로 유지되는지 확인하는 일을 좋아합니다.</p><div class="links"><a href="mailto:sudalsudal1127@naver.com">이메일</a><a href="https://github.com/SudalSudal01">GitHub</a></div></div>
 <img class="portrait" src="assets/profile-v2.jpg" alt="김명현 프로필 사진" width="660" height="859"></section>
 <section id="projects" aria-labelledby="project-heading"><div class="section-head"><h2 id="project-heading">프로젝트</h2><nav aria-label="프로젝트 바로가기"><a href="#travel-pick">여행픽</a><a href="#jette-yak">제때약</a><a href="#5asis">5ASIS</a></nav></div><article class="project" id="travel-pick" aria-labelledby="travel-pick-title">
  <p class="project-no">01<span>개인 프로젝트</span></p>
  <div class="project-body">
   <div class="project-main">
    <div><p class="eyebrow">2026.10 · 개발 중</p>
-   <h3 id="travel-pick-title">여행픽</h3><p class="lead">동행이 여행 코스를 비교하고 함께 고칠 때, 먼저 저장된 변경을 나중 요청이 덮어쓰지 않도록 했습니다.</p>
-   <p><b>맡은 일</b> 장소 변경 비교·적용 API와 공동 일정 저장을 구현했습니다. 현재 참여 권한과 일정 버전, 예약 충돌을 확인하고 일정과 변경 이력을 같은 트랜잭션에 저장했습니다.</p>
+   <h3 id="travel-pick-title">여행픽</h3><p class="lead">동행과 여행 코스를 비교하고 함께 일정을 고칠 수 있는 서비스입니다.<br>
+나중에 도착한 요청이 먼저 저장된 변경을 덮어쓰지 않도록 만들었습니다.</p>
+   <p><b>맡은 일</b> 장소를 바꾸기 전후를 비교하고 변경을 적용하는 API와 공동 일정 저장을 구현했습니다.<br>
+저장할 때 현재 참여 권한, 일정 버전, 예약 충돌 여부를 확인했습니다.<br>
+일정과 변경 이력은 같은 트랜잭션에 저장했습니다.</p>
    <ul class="stack" aria-label="사용 기술"><li>Java 21</li><li>Spring Boot 4</li><li>Spring Security</li><li>MyBatis</li><li>Oracle 19c</li><li>Flyway</li><li>React 19</li><li>TypeScript</li><li>Gemini API</li></ul>
    <div class="links"><a class="project-doc" href="projects/travel-pick.html">프로젝트 상세 문서 <span aria-hidden="true">↗</span></a><a href="https://github.com/SudalSudal01/yeohaeng-pick/blob/646d1cf/docs/verification.md#L1-L7">테스트 결과</a><a href="https://github.com/SudalSudal01/yeohaeng-pick/blob/646d1cf/docs/oracle-setup.md#L89-L95">Oracle 이모지 문제와 해결</a><a href="https://github.com/SudalSudal01/yeohaeng-pick">프로젝트 코드</a></div></div>
    <figure class="shot"><a href="./assets/travel-explore.png" aria-label="지역·취향으로 장소 탐색 원본 화면"><img src="./assets/travel-explore.png" alt="여행픽 지역·취향으로 장소 탐색 화면" loading="eager"></a><figcaption>지역·취향으로 장소 탐색 · 시연 화면</figcaption></figure>
   </div>
-  <p class="project-outcome"><b>결과와 배운 점</b> H2에서 Oracle로 옮긴 뒤 행 수와 데이터 해시를 대조했습니다. 한글·이모지 JSON을 CLOB으로 저장해 다시 읽어 검증했고, 두 환경에서 백엔드 테스트를 각각 246개 통과했습니다(2026.11.13 기록).</p>
+  <p class="project-outcome"><b>결과와 배운 점</b> H2에서 Oracle로 데이터를 옮긴 뒤 행 수와 데이터 해시를 대조했습니다.<br>
+한글과 이모지가 담긴 JSON은 CLOB으로 저장하고 다시 읽어 확인했습니다.<br>
+2026년 11월 13일 기록을 기준으로 두 환경에서 백엔드 테스트가 각각 246개 통과했습니다.</p>
  </div></article><article class="project" id="jette-yak" aria-labelledby="jette-yak-title">
  <p class="project-no">02<span>팀 프로젝트 · 5명</span></p>
  <div class="project-body">
   <div class="project-main">
    <div><p class="eyebrow">2026.09.15 ~ 2026.10.14</p>
-   <h3 id="jette-yak-title">제때약</h3><p class="lead">등록한 약과 현재 복용 중인 약을 구분하고, 의약품 주의정보를 확인하는 서비스입니다.</p>
-   <p><b>맡은 일</b> 상담 챗봇, 내 약 관리, 커뮤니티를 맡았습니다. AI가 제안한 검색 조건을 서버에서 검증하고, 로그인한 사용자의 활성 복용 기록만 비교에 사용했습니다.</p>
+   <h3 id="jette-yak-title">제때약</h3><p class="lead">등록한 약 중 현재 복용 중인 약을 따로 보고, 의약품 주의 정보를 확인할 수 있는 서비스입니다.</p>
+   <p><b>맡은 일</b> 상담 챗봇과 내 약 관리, 커뮤니티를 맡았습니다.<br>
+AI가 제안한 검색 조건은 서버에서 확인하고, 비교에는 로그인한 사용자가 현재 복용 중인 약의 기록만 사용했습니다.</p>
    <ul class="stack" aria-label="사용 기술"><li>Java 21</li><li>Spring MVC</li><li>MyBatis</li><li>Oracle</li><li>React</li><li>Gemini API</li></ul>
    <div class="links"><a class="project-doc" href="projects/jette-yak.html">프로젝트 상세 문서 <span aria-hidden="true">↗</span></a><a href="https://jette-yak-portfolio-demo.onrender.com/">제때약 데모 열기</a><a href="https://github.com/SudalSudal01/Jette-Yak">프로젝트 코드(개인 포크)</a><a href="https://github.com/jws909/Jette-Yak">팀 원본</a></div></div>
    <figure class="shot"><a href="./assets/jette-chat.jpg" aria-label="AI 상담 원본 화면"><img src="./assets/jette-chat.jpg" alt="제때약 AI 상담 화면" loading="lazy"></a><figcaption>AI 상담 · 시연 화면</figcaption></figure>
   </div>
-  <p class="project-outcome"><b>결과와 배운 점</b> AI 답변과 DB에서 확인한 정보를 구분해, 생성한 설명이 조회 근거처럼 보이지 않게 했습니다. 답변 문장보다 실제로 무엇을 조회했는지 확인하는 일이 중요하다는 걸 배웠습니다.</p>
+  <p class="project-outcome"><b>결과와 배운 점</b> AI가 작성한 설명과 DB에서 확인한 정보를 나눠 표시했습니다.<br>
+답변을 다듬는 것보다 실제로 어떤 정보를 조회했는지 확인하는 일이 먼저라는 걸 배웠습니다.</p>
  </div></article><article class="project" id="5asis" aria-labelledby="5asis-title">
  <p class="project-no">03<span>팀 프로젝트 · 4명</span></p>
  <div class="project-body">
   <div class="project-main">
    <div><p class="eyebrow">2026.08.20 ~ 2026.09.08</p>
-   <h3 id="5asis-title">5ASIS</h3><p class="lead">커뮤니티 메인에서 인기 게임과 Steam의 할인·랜덤 게임을 한 화면으로 볼 수 있게 했습니다.</p>
-   <p><b>맡은 일</b> Steam 응답을 공통 DTO로 변환하는 연동 코드와 JSP 메인 화면을 맡았습니다. 목록을 최대 6개로 제한하고, 랜덤 목록은 중복을 걸러 최대 10번까지만 목록 확보를 시도했습니다.</p>
+   <h3 id="5asis-title">5ASIS</h3><p class="lead">커뮤니티 첫 화면에서 인기 게임과 Steam 할인 게임, 무작위로 고른 게임을 함께 볼 수 있도록 만들었습니다.</p>
+   <p><b>맡은 일</b> Steam 응답을 공통 DTO로 변환하는 연동 코드와 JSP 메인 화면을 맡았습니다.<br>
+각 목록은 최대 6개로 제한했습니다.<br>
+무작위 목록은 중복을 빼고 최대 10번까지만 가져오기를 시도했습니다.</p>
    <ul class="stack" aria-label="사용 기술"><li>Java 11</li><li>Spring MVC</li><li>JSP</li><li>MyBatis</li><li>Oracle</li><li>RestTemplate</li><li>Steam Store API</li></ul>
    <div class="links"><a class="project-doc" href="projects/5asis.html">프로젝트 상세 문서 <span aria-hidden="true">↗</span></a><a href="https://github.com/SudalSudal01/Team_5asis">프로젝트 코드(개인 포크)</a><a href="https://github.com/PSK6262/Team_5asis">팀 원본</a></div></div>
    <figure class="shot"><a href="./assets/oasis-dashboard.jpg" aria-label="메인 대시보드 원본 화면"><img src="./assets/oasis-dashboard.jpg" alt="5ASIS 메인 대시보드 화면" loading="lazy"></a><figcaption>메인 대시보드 · 시연 화면</figcaption></figure>
   </div>
-  <p class="project-outcome"><b>결과와 배운 점</b> 검색 필터가 기대대로 동작하지 않았을 때 담당 팀원과 입력·기대 결과를 맞췄습니다. 수정 뒤 같은 조건으로 다시 확인하며, 재현 조건을 먼저 공유해야 작업을 나눠도 같은 문제를 확인할 수 있음을 배웠습니다.</p>
+  <p class="project-outcome"><b>결과와 배운 점</b> 검색 필터가 기대대로 동작하지 않았을 때 담당 팀원과 어떤 입력에서 문제가 생겼는지, 어떤 결과가 나와야 하는지 정리했습니다.<br>
+수정한 뒤에는 같은 조건으로 다시 확인했습니다.<br>
+재현 조건을 먼저 공유하면 작업을 나눠도 같은 문제를 살펴볼 수 있다는 걸 배웠습니다.</p>
  </div></article></section>
-<section class="about" id="about" aria-labelledby="about-title"><div><h2 id="about-title">소개</h2><p>휴먼교육센터 Java·Spring 풀스택 개발 과정에서 Java, Spring, MyBatis, Oracle을 익혔습니다. 팀으로 제때약·5ASIS를 만들었고, 개인 프로젝트 여행픽에서 공동 일정 저장과 데이터 이전을 구현했습니다.</p></div><div><h3>학력 · 교육 · 자격</h3><dl><div><dt>서원대학교</dt><dd>AI소프트웨어학과 · 2020.03 ~ 2026.02</dd></div><div><dt>휴먼교육센터</dt><dd>Java·Spring 풀스택 개발 과정 · 2026.04.20 ~ 2026.10.15</dd></div><div><dt>리눅스마스터 2급</dt><dd>취득 · 2023.12</dd></div></dl></div></section>
-</main><footer class="frame bottom" id="contact"><div><strong>김명현</strong><p>백엔드 개발자</p></div><div class="links"><a href="mailto:sudalsudal1127@naver.com">이메일</a><a href="https://github.com/SudalSudal01">GitHub</a><a href="assets/kim-myeonghyeon-portfolio.pdf?v=20261209">PDF</a><a href="#top">맨 위로 ↑</a></div></footer>
+<section class="about" id="about" aria-labelledby="about-title"><div><h2 id="about-title">소개</h2><p>휴먼교육센터 Java·Spring 풀스택 개발 과정에서 Java, Spring, MyBatis, Oracle을 익혔습니다.<br>
+팀 프로젝트로 제때약과 5ASIS를 만들었습니다.<br>
+개인 프로젝트인 여행픽에서는 공동 일정 저장을 구현하고 데이터를 이전했습니다.</p></div><div><h3>학력 · 교육 · 자격</h3><dl><div><dt>서원대학교</dt><dd>AI소프트웨어학과 · 2020.03 ~ 2026.02</dd></div><div><dt>휴먼교육센터</dt><dd>Java·Spring 풀스택 개발 과정 · 2026.04.20 ~ 2026.10.15</dd></div><div><dt>리눅스마스터 2급</dt><dd>취득 · 2023.12</dd></div></dl></div></section>
+</main><footer class="frame bottom" id="contact"><div><strong>김명현</strong><p>백엔드 개발자</p></div><div class="links"><a href="mailto:sudalsudal1127@naver.com">이메일</a><a href="https://github.com/SudalSudal01">GitHub</a><a href="assets/kim-myeonghyeon-portfolio.pdf?v=wording-1">PDF</a><a href="#top">맨 위로 ↑</a></div></footer>
 </body></html>
 
